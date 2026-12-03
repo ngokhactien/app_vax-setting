@@ -1,0 +1,7 @@
+{
+  "latestVersionCode": 92,
+  "latestVersionName": "1.9.2",
+  "releaseNotes": "- Tối ưu các thuật toán để plugin chạy nhanh hơn\n- Thêm tùy chọn đổi icon App trong cài đặt\n- Thêm chọn nguồn nhanh cho TV ở Home và phím menu\n- Thêm nhấn giữ nguồn để thêm vào yêu thích",
+  "downloadUrl": "https://raw.githubusercontent.com/ngokhactien/app_vax-setting/app2/VaxPlayer.apk",
+  "CloseApp": 1
+}
